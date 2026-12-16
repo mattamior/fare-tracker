@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-16T10:01:21.764+08:00",
-  "next_id": 756,
+  "updated_at": "2026-12-16T08:34:33+08:00",
+  "next_id": 774,
   "fares": [
     {
       "id": 1,
@@ -15692,6 +15692,366 @@
       "found_at": "2026-11-16T10:01:21.764+08:00",
       "meets_deal_bar": false,
       "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 756,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "单程",
+      "depart_date": "2026-12-25",
+      "return_date": "",
+      "airline": "Vietravel Airlines",
+      "stops": "直飞",
+      "price_cny": 451,
+      "notes": "周五出发，圣诞周末；04:50起飞；低于越南门槛600；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI1agcIARIDU1pYcgcIARIDSEFOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 757,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "单程",
+      "depart_date": "2026-12-18",
+      "return_date": "",
+      "airline": "Vietravel Airlines",
+      "stops": "直飞",
+      "price_cny": 502,
+      "notes": "周五；12/17周四同为502；低于越南门槛600；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDU1pYcgcIARIDSEFOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 758,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "单程",
+      "depart_date": "2027-02-26",
+      "return_date": "",
+      "airline": "香港快运",
+      "stops": "直飞",
+      "price_cny": 490,
+      "notes": "周五；2/12周五同价490；07:35起飞；低于越南门槛600；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTI2agcIARIDSEtHcgcIARIDSEFOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 759,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "单程",
+      "depart_date": "2027-02-12",
+      "return_date": "",
+      "airline": "香港快运",
+      "stops": "直飞",
+      "price_cny": 490,
+      "notes": "周五；低于越南门槛600；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEyagcIARIDSEtHcgcIARIDSEFOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 760,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "单程",
+      "depart_date": "2027-04-09",
+      "return_date": "",
+      "airline": "香港快运",
+      "stops": "直飞",
+      "price_cny": 500,
+      "notes": "周五；4/23、5月多数周五及6/4、6/11同为500；低于越南门槛600；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA0LTA5agcIARIDSEtHcgcIARIDSEFOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 761,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "单程",
+      "depart_date": "2027-01-28",
+      "return_date": "",
+      "airline": "亚航",
+      "stops": "经停1",
+      "price_cny": 758,
+      "notes": "周四，春节前；吉隆坡转机；直飞约1197；低于印尼门槛1000；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDQ0FOcgcIARIDQ0dLQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 762,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "单程",
+      "depart_date": "2027-01-21",
+      "return_date": "",
+      "airline": "春秋航空",
+      "stops": "直飞",
+      "price_cny": 980,
+      "notes": "周四，春节前；低于印尼门槛1000；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTIxagcIARIDU1pYcgcIARIDQ0dLQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 763,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "单程",
+      "depart_date": "2027-01-29",
+      "return_date": "",
+      "airline": "春秋航空",
+      "stops": "直飞",
+      "price_cny": 980,
+      "notes": "周五，春节前；3/5周五同价980；低于印尼门槛1000；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDQ0FOcgcIARIDQ0dLQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 764,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "巴厘岛",
+      "destination_airport": "DPS",
+      "trip_type": "单程",
+      "depart_date": "2027-02-19",
+      "return_date": "",
+      "airline": "酷航",
+      "stops": "经停1",
+      "price_cny": 974,
+      "notes": "周五；新加坡转机；2/26周五同价；直飞约1328；低于印尼门槛1000；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE5agcIARIDQ0FOcgcIARIDRFBTQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 765,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "往返",
+      "depart_date": "2026-12-25",
+      "return_date": "2026-12-29",
+      "airline": "Vietravel Airlines",
+      "stops": "直飞",
+      "price_cny": 924,
+      "notes": "单程451配+4；+7（1/1回）同为924；+10（1/4回）1219；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI1agcIARIDU1pYcgcIARIDSEFOGh4SCjIwMjYtMTItMjlqBwgBEgNIQU5yBwgBEgNTWlhAAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 766,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "往返",
+      "depart_date": "2026-12-18",
+      "return_date": "2026-12-22",
+      "airline": "Vietravel Airlines",
+      "stops": "直飞",
+      "price_cny": 975,
+      "notes": "单程502配返程；+4/+7/+10同价975；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTE4agcIARIDU1pYcgcIARIDSEFOGh4SCjIwMjYtMTItMjJqBwgBEgNIQU5yBwgBEgNTWlhAAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 767,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "往返",
+      "depart_date": "2027-02-26",
+      "return_date": "2027-03-05",
+      "airline": "香港快运",
+      "stops": "直飞",
+      "price_cny": 863,
+      "notes": "单程490配+7最划算；+4=1018，+10=933；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTI2agcIARIDSEtHcgcIARIDSEFOGh4SCjIwMjctMDMtMDVqBwgBEgNIQU5yBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 768,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "往返",
+      "depart_date": "2027-02-12",
+      "return_date": "2027-02-16",
+      "airline": "香港快运",
+      "stops": "直飞",
+      "price_cny": 1104,
+      "notes": "单程490配+4最划算；+7=1360，+10=1232；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEyagcIARIDSEtHcgcIARIDSEFOGh4SCjIwMjctMDItMTZqBwgBEgNIQU5yBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:32+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 769,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "河内",
+      "destination_airport": "HAN",
+      "trip_type": "往返",
+      "depart_date": "2027-04-09",
+      "return_date": "2027-04-13",
+      "airline": "香港快运",
+      "stops": "直飞",
+      "price_cny": 883,
+      "notes": "单程500配返程；+4/+7/+10同价883；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA0LTA5agcIARIDSEtHcgcIARIDSEFOGh4SCjIwMjctMDQtMTNqBwgBEgNIQU5yBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:33+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 770,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "往返",
+      "depart_date": "2027-01-28",
+      "return_date": "2027-02-01",
+      "airline": "亚航",
+      "stops": "经停1",
+      "price_cny": 1506,
+      "notes": "单程758配+4最划算；+7=1749，+10=2340（+10最低为直飞）；春节前；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI4agcIARIDQ0FOcgcIARIDQ0dLGh4SCjIwMjctMDItMDFqBwgBEgNDR0tyBwgBEgNDQU5AAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:33+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 771,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "往返",
+      "depart_date": "2027-01-21",
+      "return_date": "2027-01-28",
+      "airline": "春秋航空",
+      "stops": "直飞",
+      "price_cny": 2137,
+      "notes": "单程980配+7；+4=2187，+10=3061经停；春节前；往返明显高于单程",
+      "found_at": "2026-12-16T08:34:33+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 772,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "巴厘岛",
+      "destination_airport": "DPS",
+      "trip_type": "往返",
+      "depart_date": "2027-02-19",
+      "return_date": "2027-02-23",
+      "airline": "酷航",
+      "stops": "经停1",
+      "price_cny": 1788,
+      "notes": "单程974配+4最划算；+7=2251经停，+10=3043经停；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE5agcIARIDQ0FOcgcIARIDRFBTGh4SCjIwMjctMDItMjNqBwgBEgNEUFNyBwgBEgNDQU5AAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:33+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 773,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "越南",
+      "destination_city": "胡志明",
+      "destination_airport": "SGN",
+      "trip_type": "单程",
+      "depart_date": "2027-01-15",
+      "return_date": "",
+      "airline": "Vietravel Airlines",
+      "stops": "直飞",
+      "price_cny": 628,
+      "notes": "接近越南门槛600；1/21、1/22、1/28、1/29同价；春节前；往返+4=1170 +7=1172 +10=1568；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU1pYcgcIARIDU0dOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-16T08:34:33+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
       "is_example": false
     }
   ]
