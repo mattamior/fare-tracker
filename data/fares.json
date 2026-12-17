@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T08:34:33+08:00",
-  "next_id": 774,
+  "updated_at": "2026-12-17T08:37:31+08:00",
+  "next_id": 782,
   "fares": [
     {
       "id": 1,
@@ -16050,6 +16050,166 @@
       "price_cny": 628,
       "notes": "接近越南门槛600；1/21、1/22、1/28、1/29同价；春节前；往返+4=1170 +7=1172 +10=1568；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDU1pYcgcIARIDU0dOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
       "found_at": "2026-12-16T08:34:33+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 774,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "胡志明",
+      "destination_airport": "SGN",
+      "trip_type": "单程",
+      "depart_date": "2026-12-25",
+      "return_date": "",
+      "airline": "Sun PhuQuoc Airways",
+      "stops": "经停1",
+      "price_cny": 599,
+      "notes": "周五出发，圣诞周末；富国岛转机，转机约9小时50分，总时长13小时50分，次日09:50到达；低于越南门槛600；上次同日最低1379；往返+4=1260 +7=1384 +10=1354；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI1agcIARIDSEtHcgcIARIDU0dOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-17T08:37:31+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 775,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "胡志明",
+      "destination_airport": "SGN",
+      "trip_type": "单程",
+      "depart_date": "2027-02-26",
+      "return_date": "",
+      "airline": "Sun PhuQuoc Airways",
+      "stops": "经停1",
+      "price_cny": 642,
+      "notes": "周五；3/5、3/12周五同价642；富国岛转机，转机约13小时，总时长17小时；接近越南门槛600；上次同日最低1114；往返+4/+7/+10均1303；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTI2agcIARIDSEtHcgcIARIDU0dOQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-17T08:37:31+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 776,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "单程",
+      "depart_date": "2026-12-25",
+      "return_date": "",
+      "airline": "印度尼西亚传斯努萨航空",
+      "stops": "直飞",
+      "price_cny": 892,
+      "notes": "周五出发，圣诞周末；02:30起飞（凌晨红眼）；低于印尼门槛1000；上次同日最低1080；往返+4=2049 +7=1817 +10=1817；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI1agcIARIDQ0FOcgcIARIDQ0dLQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-17T08:37:31+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 777,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "单程",
+      "depart_date": "2027-01-29",
+      "return_date": "",
+      "airline": "印度尼西亚传斯努萨航空",
+      "stops": "直飞",
+      "price_cny": 892,
+      "notes": "周五，春节前；02:30起飞（凌晨红眼）；1/22、3/5、3/26、4/2、4/30、5/14、5/21、6/4等同价892（5/28为891）；低于印尼门槛1000；上次1/29春航直飞980；往返+4=2063 +7=1736 +10=1738；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDQ0FOcgcIARIDQ0dLQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-17T08:37:31+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 778,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "胡志明",
+      "destination_airport": "SGN",
+      "trip_type": "往返",
+      "depart_date": "2026-12-25",
+      "return_date": "2026-12-29",
+      "airline": "Sun PhuQuoc Airways",
+      "stops": "经停1",
+      "price_cny": 1260,
+      "notes": "单程599配+4最划算；+7（1/1回）1384，+10（1/4回）1354；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI1agcIARIDSEtHcgcIARIDU0dOGh4SCjIwMjYtMTItMjlqBwgBEgNTR05yBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-17T08:37:31+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 779,
+      "origin": [
+        "HKG"
+      ],
+      "destination_country": "越南",
+      "destination_city": "胡志明",
+      "destination_airport": "SGN",
+      "trip_type": "往返",
+      "depart_date": "2027-02-26",
+      "return_date": "2027-03-02",
+      "airline": "Sun PhuQuoc Airways",
+      "stops": "经停1",
+      "price_cny": 1303,
+      "notes": "单程642配返程；+4/+7（3/5回）/+10（3/8回）同价1303；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTI2agcIARIDSEtHcgcIARIDU0dOGh4SCjIwMjctMDMtMDJqBwgBEgNTR05yBwgBEgNIS0dAAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-17T08:37:31+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 780,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "往返",
+      "depart_date": "2026-12-25",
+      "return_date": "2027-01-01",
+      "airline": "印度尼西亚传斯努萨航空",
+      "stops": "直飞",
+      "price_cny": 1817,
+      "notes": "单程892配+7最划算；+4（12/29回）2049，+10（1/4回）1817；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI1agcIARIDQ0FOcgcIARIDQ0dLGh4SCjIwMjctMDEtMDFqBwgBEgNDR0tyBwgBEgNDQU5AAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-17T08:37:31+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 781,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "往返",
+      "depart_date": "2027-01-29",
+      "return_date": "2027-02-05",
+      "airline": "印度尼西亚传斯努萨航空",
+      "stops": "直飞",
+      "price_cny": 1736,
+      "notes": "单程892配+7最划算；+4（2/2回）2063，+10（2/8回）1738；春节前；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDQ0FOcgcIARIDQ0dLGh4SCjIwMjctMDItMDVqBwgBEgNDR0tyBwgBEgNDQU5AAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-17T08:37:31+08:00",
       "meets_deal_bar": false,
       "deal_bar_override": false,
       "is_example": false
