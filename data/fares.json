@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T08:37:31+08:00",
-  "next_id": 782,
+  "updated_at": "2026-12-18T08:33:43+08:00",
+  "next_id": 786,
   "fares": [
     {
       "id": 1,
@@ -16210,6 +16210,86 @@
       "price_cny": 1736,
       "notes": "单程892配+7最划算；+4（2/2回）2063，+10（2/8回）1738；春节前；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTI5agcIARIDQ0FOcgcIARIDQ0dLGh4SCjIwMjctMDItMDVqBwgBEgNDR0tyBwgBEgNDQU5AAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
       "found_at": "2026-12-17T08:37:31+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 782,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "泰国",
+      "destination_city": "曼谷",
+      "destination_airport": "DMK",
+      "trip_type": "单程",
+      "depart_date": "2027-02-12",
+      "return_date": "",
+      "airline": "泰狮航空",
+      "stops": "直飞",
+      "price_cny": 540,
+      "notes": "周五；02:50起飞（凌晨红眼），04:50到廊曼；接近泰国门槛500；昨天泰国最低约592/620，该日昨天未扫到报价；往返+4（2/16回）1591 +7（2/19回）1492 +10（2/22回）1256；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEyagcIARIDQ0FOcgcIARIDRE1LQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-18T08:33:43+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 783,
+      "origin": [
+        "CAN"
+      ],
+      "destination_country": "泰国",
+      "destination_city": "曼谷",
+      "destination_airport": "DMK",
+      "trip_type": "往返",
+      "depart_date": "2027-02-12",
+      "return_date": "2027-02-22",
+      "airline": "泰狮航空",
+      "stops": "直飞",
+      "price_cny": 1256,
+      "notes": "单程540配+10最划算；+4（2/16回）1591，+7（2/19回）1492；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTEyagcIARIDQ0FOcgcIARIDRE1LGh4SCjIwMjctMDItMjJqBwgBEgNETUtyBwgBEgNDQU5AAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-18T08:33:43+08:00",
+      "meets_deal_bar": false,
+      "deal_bar_override": false,
+      "is_example": false
+    },
+    {
+      "id": 784,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "单程",
+      "depart_date": "2026-12-24",
+      "return_date": "",
+      "airline": "春秋航空",
+      "stops": "直飞",
+      "price_cny": 880,
+      "notes": "周四，圣诞周末；13:55起飞，18:20到达；低于印尼门槛1000；上次同日980；往返+4（12/28回）2231 +7（12/31回）1937 +10（1/3回）3294经停；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDU1pYcgcIARIDQ0dLQAFIAXABggELCP___________wGYAQI&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-18T08:33:43+08:00",
+      "meets_deal_bar": true,
+      "deal_bar_override": null,
+      "is_example": false
+    },
+    {
+      "id": 785,
+      "origin": [
+        "SZX"
+      ],
+      "destination_country": "印尼",
+      "destination_city": "雅加达",
+      "destination_airport": "CGK",
+      "trip_type": "往返",
+      "depart_date": "2026-12-24",
+      "return_date": "2026-12-31",
+      "airline": "春秋航空",
+      "stops": "直飞",
+      "price_cny": 1937,
+      "notes": "单程880配+7最划算；+4（12/28回）2231，+10（1/3回）3294经停；圣诞周末；https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTEyLTI0agcIARIDU1pYcgcIARIDQ0dLGh4SCjIwMjYtMTItMzFxBwgBEgNDR0tyBwgBEgNTWlhAAUgBcAGCAQsI____________AZgBAQ&hl=zh-CN&curr=CNY",
+      "found_at": "2026-12-18T08:33:43+08:00",
       "meets_deal_bar": false,
       "deal_bar_override": false,
       "is_example": false
